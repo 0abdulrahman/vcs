@@ -7,7 +7,6 @@ interface CategoryPageProps {
 
 export async function generateMetadata({ params }: CategoryPageProps): Promise<Metadata> {
   const { id } = await params;
-  throw new Error('Unexpected error');
 
   return {
     title: `Category ${id} | NEXT.js`,
